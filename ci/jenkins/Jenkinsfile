@@ -32,7 +32,7 @@ pipeline {
             agent {
                 docker {
                     // La etiqueta DEBE coincidir con playwright==X de requirements.txt y el Dockerfile
-                    image 'mcr.microsoft.com/playwright/python:v1.63.0-noble'
+                    image 'mcr.microsoft.com/playwright/python:v1.65.3-noble'
                     // init: recoge procesos zombis de los navegadores; ipc=host: evita que Chromium
                     // se quede sin memoria compartida (recomendación de la doc de Playwright)
                     args '--init --ipc=host'

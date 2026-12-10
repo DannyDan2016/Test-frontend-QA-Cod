@@ -1,8 +1,8 @@
 # Imagen oficial de Playwright para Python. La etiqueta DEBE coincidir con la versión
-# de playwright fijada en requirements.txt (playwright==1.63.0): así los navegadores que
+# de playwright fijada en requirements.txt (playwright==1.65.3): así los navegadores que
 # trae la imagen (en /ms-playwright) son exactamente los que espera la librería y no hace
 # falta ejecutar `playwright install`.
-FROM mcr.microsoft.com/playwright/python:v1.63.0-noble
+FROM mcr.microsoft.com/playwright/python:v1.65.3-noble
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \

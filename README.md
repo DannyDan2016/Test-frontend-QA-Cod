@@ -26,15 +26,15 @@ No pretende cubrir todo el sitio: es una **muestra curada de 12 escenarios (23 e
 | Pieza | Versión | Para qué |
 |---|---|---|
 | Python | 3.12 | lenguaje |
-| Playwright (sync API) | 1.63.0 | automatización del navegador |
-| pytest | 9.1.1 | runner |
-| pytest-playwright | 0.9.0 | fixtures de navegador, artefactos de fallos |
-| pytest-bdd | 9.0.0 | Gherkin en español |
+| Playwright (sync API) | 1.65.3 | automatización del navegador |
+| pytest | 9.2.0 | runner |
+| pytest-playwright | 0.10.0 | fixtures de navegador, artefactos de fallos |
+| pytest-bdd | 9.0.1 | Gherkin en español |
 | pytest-xdist | 3.8.0 | ejecución en paralelo |
 | allure-pytest-bdd · Allure 3 | 2.16.2 · 3.19.1 | resultados y reporte |
-| PyYAML · python-dotenv | 6.0.3 · 1.2.3 | datos por ambiente y configuración |
-| ruff | 0.16.9 | linter y formatter |
-| Docker | `mcr.microsoft.com/playwright/python:v1.63.0-noble` | ejecución reproducible (local y CI) |
+| PyYAML · python-dotenv | 6.0.4 · 1.2.4 | datos por ambiente y configuración |
+| ruff | 0.17.6 | linter y formatter |
+| Docker | `mcr.microsoft.com/playwright/python:v1.65.3-noble` | ejecución reproducible (local y CI) |
 
 ## Arquitectura
 
