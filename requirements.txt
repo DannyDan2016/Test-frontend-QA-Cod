@@ -1,5 +1,5 @@
 # Dependencias de ejecución (versiones fijadas para builds reproducibles)
-playwright==1.65.3
+playwright==1.66.1
 pytest==9.2.0
 pytest-playwright==0.10.0
 # BDD con Gherkin en español. allure-pytest-bdd SUSTITUYE a allure-pytest:
@@ -7,7 +7,7 @@ pytest-playwright==0.10.0
 pytest-bdd==9.0.1
 allure-pytest-bdd==2.16.2
 # Ejecución en paralelo (pytest -n auto)
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 # Datos de prueba y valores esperados en YAML (data/comun + data/<env>)
-PyYAML==6.0.4
+PyYAML==6.0.5
 python-dotenv==1.2.4
